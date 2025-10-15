@@ -1,0 +1,77 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: #1f2937;
+  background: #808080;
+}
+
+.site-header, .site-footer {
+  text-align: center;
+  padding: 16px 12px;
+}
+
+.site-header h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.btn {
+  appearance: none;
+  border: 1px solid #c7d2fe;
+  background: #ffffff;
+  color: #111827;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.05s ease, box-shadow 0.2s ease, background 0.2s ease;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+}
+
+.btn:hover { box-shadow: 0 4px 10px rgba(0,0,0,0.08); }
+.btn:active { transform: translateY(1px); }
+.btn.primary {
+  background: #4f46e5;
+  color: #ffffff;
+  border-color: #4f46e5;
+}
+.btn.primary:hover { background: #4338ca; }
+
+.stage {
+  display: grid;
+  place-items: center;
+  min-height: 320px;
+  padding: 16px;
+}
+
+.color-box {
+  width: 260px;
+  height: 180px;
+  border-radius: 16px;
+  border: 2px solid rgba(0,0,0,0.06);
+  background: #0000FF;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08), inset 0 0 0 1px rgba(255,255,255,0.6);
+  transition: background 200ms ease, transform 150ms ease;
+}
+
+.color-box:active { transform: scale(0.99); }
+
+.site-footer { color: #000000; }
+
+
